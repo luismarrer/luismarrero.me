@@ -1,19 +1,19 @@
 {
-  "last_checked_at": "2026-12-24T17:52:27+00:00",
+  "last_checked_at": "2026-12-25T17:53:32+00:00",
   "targets": {
     "deepseek-pricing": {
-      "content_hash": "6e125bc1b2492bb43c6b0457339500964e2023c845b162962ebf1f3cd6b201f3",
-      "content_length": 29608,
-      "last_changed_at": "2026-12-17T17:16:58+00:00",
-      "last_checked_at": "2026-12-24T17:52:27+00:00",
+      "content_hash": "8cdf5407047494abfb3405e1cad6a4f5675b836e171a11a1271bdc0335802d00",
+      "content_length": 29632,
+      "last_changed_at": "2026-12-25T17:53:32+00:00",
+      "last_checked_at": "2026-12-25T17:53:32+00:00",
       "status_code": 200,
       "url": "https://api-docs.deepseek.com/quick_start/pricing"
     },
     "deepseek-updates": {
-      "content_hash": "1b3bcc8cc8642688d9ee2ff61a7db1e0db072abd04ea4538bd8378e97982d386",
-      "content_length": 60688,
-      "last_changed_at": "2026-12-17T17:16:58+00:00",
-      "last_checked_at": "2026-12-24T17:52:27+00:00",
+      "content_hash": "43c37ff346be437f86195e4ea42fefcf14cd38aa5346bd5b9e3610e1c1ba1cb9",
+      "content_length": 61844,
+      "last_changed_at": "2026-12-25T17:53:32+00:00",
+      "last_checked_at": "2026-12-25T17:53:32+00:00",
       "status_code": 200,
       "url": "https://api-docs.deepseek.com/updates"
     }
