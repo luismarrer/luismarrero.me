@@ -1,11 +1,11 @@
 {
-  "last_checked_at": "2026-12-25T17:53:32+00:00",
+  "last_checked_at": "2026-12-26T16:56:27+00:00",
   "targets": {
     "deepseek-pricing": {
       "content_hash": "8cdf5407047494abfb3405e1cad6a4f5675b836e171a11a1271bdc0335802d00",
       "content_length": 29632,
       "last_changed_at": "2026-12-25T17:53:32+00:00",
-      "last_checked_at": "2026-12-25T17:53:32+00:00",
+      "last_checked_at": "2026-12-26T16:56:27+00:00",
       "status_code": 200,
       "url": "https://api-docs.deepseek.com/quick_start/pricing"
     },
@@ -13,7 +13,7 @@
       "content_hash": "43c37ff346be437f86195e4ea42fefcf14cd38aa5346bd5b9e3610e1c1ba1cb9",
       "content_length": 61844,
       "last_changed_at": "2026-12-25T17:53:32+00:00",
-      "last_checked_at": "2026-12-25T17:53:32+00:00",
+      "last_checked_at": "2026-12-26T16:56:27+00:00",
       "status_code": 200,
       "url": "https://api-docs.deepseek.com/updates"
     }
