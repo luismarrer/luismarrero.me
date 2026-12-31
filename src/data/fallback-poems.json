@@ -134,5 +134,105 @@
   {
     "title": "La Llave del Último Cuarto",
     "poem": "Hay un cuarto al final del pasillo\nque abro solo cuando todo duerme.\nAdentro guardo la llave,\nuna silla y una lámpara\nque nunca se apaga del todo."
+  },
+  {
+    "title": "El Parche del Sábado",
+    "poem": "Un parche diminuto\ntapa la grieta del sábado.\nLa prueba lo mira de reojo\ny asiente sin decir nada.\nEl café se queda quieto\nen la mesa del taller."
+  },
+  {
+    "title": "La Cinta Métrica del Refactor",
+    "poem": "Mido el pasillo con la cinta\nantes de mover el armario.\nEl refactor espera paciente\ncon las mangas recogidas.\nNadie quiere un pasillo\nque quepa a medias."
+  },
+  {
+    "title": "Inventario del Cajón",
+    "poem": "En el cajón del escritorio\nduermen tres parches viejos,\nuna nota con un nombre\nque ya no recuerdo bien\ny un lápiz sin punta\nque sigue ahí por costumbre."
+  },
+  {
+    "title": "El Semáforo de la Cola",
+    "poem": "La cola avanza de a uno,\ncomo una fila de hormigas\nque aprendieron a esperar.\nEl semáforo cambia en verde\ncuando el último termina\nde atarse los cordones."
+  },
+  {
+    "title": "La Podadora del Viernes",
+    "poem": "El viernes llega con tijeras\ny recorta las ramas secas.\nLo que sobra se va sin ruido,\nlo que queda respira mejor.\nEl jardín no lo agradece,\npero el lunes lo nota."
+  },
+  {
+    "title": "Contrato con el Reloj",
+    "poem": "Firmo un contrato con el reloj:\ntreinta minutos de concentración\na cambio de una pausa breve.\nEl reloj cumple su parte,\nyo finjo cumplir la mía\ny el té se enfría entre ambos."
+  },
+  {
+    "title": "El Mapa del Sótano",
+    "poem": "Dibujo el sótano en una hoja:\ncañerías, cajas, un pasillo\nque dobla dos veces.\nQuien baje mañana\nencontrará la luz encendida\ny el mapa sobre la escalera."
+  },
+  {
+    "title": "La Cinta Adhesiva del Arreglo",
+    "poem": "Un pedazo de cinta sostiene\nlo que la prisa no terminó.\nNo es elegante, lo sé,\npero aguanta la lluvia\ny el viento de la tarde\nsin pedir explicaciones."
+  },
+  {
+    "title": "El Índice del Cuaderno",
+    "poem": "Numeré las páginas del cuaderno\npara saber por dónde iba.\nLa número doce falta,\nla arranqué sin querer\ny ahora el índice la busca\ncon cierta dignidad."
+  },
+  {
+    "title": "La Báscula del Despliegue",
+    "poem": "Peso cada cambio en la báscula\nantes de subirlo al aire.\nSi pesa más de la cuenta,\nlo devuelvo al taller\ny le quito una tuerca\nhasta que respire."
+  },
+  {
+    "title": "El Turno del Gato",
+    "poem": "El gato se sienta en el teclado\na las tres de la tarde.\nYo espero, con paciencia,\nque termine su discurso.\nCuando se va, el cursor\nsigue parpadeando en la misma palabra."
+  },
+  {
+    "title": "La Caja de Herramientas",
+    "poem": "Abro la caja despacio:\ndestornillador, llave, cinta,\nun manual que nadie leyó\ny una tuerca que sobra\nde algún mueble que olvidé.\nTodo sirve, tarde o temprano."
+  },
+  {
+    "title": "El Rincón del Borrador",
+    "poem": "En el rincón del borrador\nse apilan cosas que no publiqué:\nuna idea a medio hacer,\nun nombre mal escrito\ny una tarde entera\nque no supe aprovechar."
+  },
+  {
+    "title": "La Cinta del Tiempo",
+    "poem": "El tiempo se mide en cintas\nque se cortan al final del día.\nGuardo un trozo en el bolsillo\npor si mañana necesito\nrecordar que algo avanzó\naunque no se note."
+  },
+  {
+    "title": "El Farol del Garaje",
+    "poem": "Dejo el farol encendido en el garaje\npara quien llegue después.\nNo sé quién será,\npero la luz cuesta poco\ny la oscuridad del pasillo\nes más larga de lo que parece."
+  },
+  {
+    "title": "La Firma del Cartero",
+    "poem": "El cartero firma el recibo\ny se va sin mirar atrás.\nYo guardo la firma en un cajón\npor si acaso alguien pregunta\nquién dejó el paquete\nen la puerta equivocada."
+  },
+  {
+    "title": "El Mantel de la Revisión",
+    "poem": "Extiendo el mantel de la revisión\nsobre la mesa larga.\nCada comentario es un plato\nque alguien dejó a medio comer.\nAl final recogemos todo\ny cerramos la puerta con cuidado."
+  },
+  {
+    "title": "La Regla del Carpintero",
+    "poem": "El carpintero mide dos veces\ny corta una sola vez.\nYo mido tres, corto una\ny guardo el sobrante\nen el cajón de las promesas\nque aún no cumplí."
+  },
+  {
+    "title": "El Hilo del Tendedero",
+    "poem": "Tiendo las tareas en el hilo\ny el viento las sacude.\nAlgunas caen al patio,\notras aguantan la tarde.\nAl anochecer recojo\nlas que se dejaron secar."
+  },
+  {
+    "title": "La Nota en la Puerta",
+    "poem": "Dejo una nota en la puerta:\n«Vuelvo en una hora».\nLa nota miente un poco,\npero la casa la recibe\ncomo si fuera verdad\ny sigue con su vida."
+  },
+  {
+    "title": "El Reloj del Taller",
+    "poem": "El reloj del taller atrasa\ncinco minutos, siempre.\nNadie lo corrige porque\nesos cinco minutos son\nde quien llega corriendo\ny se sienta sin aliento."
+  },
+  {
+    "title": "La Cesta del Recado",
+    "poem": "Llevo la cesta del recado\npor el pasillo del edificio.\nDentro van tres pedidos,\nuna disculpa y un café.\nNadie mira la cesta,\npero todos agradecen el gesto."
+  },
+  {
+    "title": "El Sello del Sobre",
+    "poem": "Un sello viejo cierra el sobre\nque contiene el informe.\nLo pego con cuidado,\ncomo si pesara más\nque las hojas que guarda\ny el viaje que le espera."
+  },
+  {
+    "title": "La Vela del Servidor",
+    "poem": "Dejo una vela encendida\njunto al servidor que zumba.\nNo es superstición,\nes costumbre de quien cuida\nlo que no puede ver\ny confía en que siga."
+  },
+  {
+    "title": "El Cuaderno de las Tardes",
+    "poem": "Cada tarde escribo una página\nen el cuaderno que nadie lee.\nAl final del mes lo hojeo\ny descubro que el trabajo\nfue menos de lo que pensaba\ny más de lo que parecía."
   }
 ]
